@@ -48,8 +48,7 @@ if (isset($_POST['submit'])) {
 <link rel="stylesheet" href="style.css"></head>
 <body>
 
-    <h2>Student Registration Form</h2>
-
+    <h2>Student Registration System</h2>
     <form method="POST" action="">
 
         <label>Full Name:</label>
